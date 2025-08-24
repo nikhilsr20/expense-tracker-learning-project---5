@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+#nav{
+    /* Gradient setup */
+  background: linear-gradient(90deg, rgb(183, 117, 117),rgb(111, 111, 111), rgb(97, 119, 161));
+  background-size: 200% 200%; 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Animation */
+  animation: gradient-x 5s ease infinite;
+}
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
